@@ -1,0 +1,12 @@
+https://kartmatchbackend.onrender.com/vendors?offset=0&limit=10
+Api Data
+
+They are using cloudinary for image service
+
+App Made in CRA Old React Version
+ 
+Reverse Geocoding service
+https://opencagedata.com/pricing
+ 
+Theme and UI
+https://nextui.org/
